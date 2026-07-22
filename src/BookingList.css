@@ -1,0 +1,142 @@
+.booking-container {
+
+    min-height: 100vh;
+
+    padding: 40px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f5f7fa,
+            #eaf1fb
+        );
+}
+
+/* Hero Section */
+
+.hero-section {
+
+    text-align: center;
+
+    padding: 50px;
+
+    margin-bottom: 40px;
+
+    border-radius: 25px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1565c0,
+            #42a5f5
+        );
+
+    box-shadow:
+        0 15px 35px
+        rgba(0, 0, 0, 0.15);
+}
+
+/* Stats */
+
+.stats-card {
+
+    border-radius: 20px !important;
+
+    transition: all 0.3s ease !important;
+}
+
+.stats-card:hover {
+
+    transform:
+        translateY(-6px);
+}
+
+.stats-icon {
+
+    font-size: 60px !important;
+
+    color: #1565c0;
+
+    margin-bottom: 15px;
+}
+
+/* Search */
+
+.search-box {
+
+    margin-bottom: 25px !important;
+
+    background: white;
+
+    border-radius: 12px;
+}
+
+/* Table */
+
+.table-container {
+
+    border-radius: 20px !important;
+
+    overflow: hidden;
+}
+
+.MuiTableHead-root {
+
+    background:
+        linear-gradient(
+            135deg,
+            #e3f2fd,
+            #bbdefb
+        );
+}
+
+.MuiTableCell-head {
+
+    font-weight: 700 !important;
+
+    color: #0f4c81;
+}
+
+.MuiTableRow-root:hover {
+
+    background:
+        rgba(
+            21,
+            101,
+            192,
+            0.05
+        );
+}
+
+/* Actions */
+
+.action-buttons {
+
+    display: flex;
+
+    gap: 10px;
+
+    align-items: center;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+
+        padding: 30px;
+    }
+
+    .hero-section h1 {
+
+        font-size: 2rem;
+    }
+
+    .action-buttons {
+
+        flex-direction: column;
+    }
+}

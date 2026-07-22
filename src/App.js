@@ -1,25 +1,49 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import Navbar from "./Navbar";
+import BookingList from "./BookingList";
+import BookingForm from "./BookingForm";
+import BookingDetails from "./BookingDetails";
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+
+    return (
+
+        <BrowserRouter>
+
+            <div className="app-container">
+
+                <Navbar />
+
+                <main>
+
+                    <Routes>
+
+                        <Route
+                            path="/"
+                            element={<BookingList />}
+                        />
+
+                        <Route
+                            path="/create-booking"
+                            element={<BookingForm />}
+                        />
+
+                        <Route
+                            path="/bookings/:id"
+                            element={<BookingDetails />}
+                        />
+
+                    </Routes>
+
+                </main>
+
+            </div>
+
+        </BrowserRouter>
+
+    );
 }
 
 export default App;

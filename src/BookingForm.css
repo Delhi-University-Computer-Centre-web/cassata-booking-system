@@ -1,0 +1,115 @@
+.booking-page {
+
+    min-height: 100vh;
+
+    padding: 40px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f5f7fa,
+            #e4ecfb
+        );
+}
+
+.booking-hero {
+
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+.booking-hero h1 {
+
+    font-size: 2.8rem;
+
+    font-weight: 700;
+
+    color: #0f4c81;
+}
+
+.booking-hero p {
+
+    color: #6c757d;
+
+    font-size: 1.05rem;
+}
+
+.passenger-card {
+
+    border-radius: 25px !important;
+
+    transition: all 0.3s ease !important;
+
+    overflow: hidden;
+
+    background: white !important;
+}
+
+.passenger-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 14px 35px
+        rgba(0,0,0,0.12) !important;
+}
+
+.section-title {
+
+    color: #1565c0;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+.submit-btn {
+
+    height: 60px;
+
+    font-size: 18px !important;
+
+    font-weight: 700 !important;
+
+    border-radius: 15px !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1565c0,
+            #1976d2
+        ) !important;
+}
+
+.submit-btn:hover {
+
+    background:
+        linear-gradient(
+            135deg,
+            #0d47a1,
+            #1565c0
+        ) !important;
+}
+
+.airline-banner {
+
+    background:
+        linear-gradient(
+            135deg,
+            #1565c0,
+            #42a5f5
+        );
+
+    color: white;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    margin-bottom: 30px;
+
+    box-shadow:
+        0 10px 25px
+        rgba(0,0,0,0.15);
+}

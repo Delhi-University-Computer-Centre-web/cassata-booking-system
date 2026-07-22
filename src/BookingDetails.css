@@ -1,0 +1,99 @@
+/* .booking-details-container {
+
+    padding: 20px;
+}
+
+.details-banner {
+
+    background: linear-gradient(
+        135deg,
+        #0f4c81,
+        #1976d2
+    );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    margin-bottom: 30px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0,0,0,0.15);
+}
+
+.details-banner h1 {
+
+    font-size: 2.4rem;
+
+    font-weight: bold;
+}
+
+.details-banner p {
+
+    font-size: 1.1rem;
+
+    margin-top: 10px;
+}
+
+.details-card {
+
+    border: none;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.details-header {
+
+    background: linear-gradient(
+        135deg,
+        #0f4c81,
+        #1976d2
+    );
+
+    color: white;
+}
+
+.detail-box {
+
+    background: #f8f9fa;
+
+    border-radius: 15px;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    transition: 0.3s;
+
+    border-left: 5px solid #1976d2;
+}
+
+.detail-box:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 5px 15px
+        rgba(0,0,0,0.1);
+}
+
+.detail-box h6 {
+
+    color: #6c757d;
+
+    margin-bottom: 10px;
+}
+
+.detail-box h4 {
+
+    color: #0f4c81;
+
+    font-weight: 700;
+} */

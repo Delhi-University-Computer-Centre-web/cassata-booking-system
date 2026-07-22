@@ -1,38 +1,115 @@
-.App {
-  text-align: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+
+    background-color: #f4f7fb;
+
+    font-family:
+        "Segoe UI",
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif;
+
+    min-height: 100vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+#root {
+
+    min-height: 100vh;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.app-container {
+
+    min-height: 100vh;
 }
 
-.App-link {
-  color: #61dafb;
+/* Global Card Styling */
+
+.card {
+
+    border: none !important;
+
+    border-radius: 20px !important;
+
+    overflow: hidden;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Buttons */
+
+.btn {
+
+    border-radius: 10px !important;
+
+    font-weight: 500;
+}
+
+/* Form Controls */
+
+.form-control {
+
+    border-radius: 10px !important;
+}
+
+.form-control:focus {
+
+    border-color: #1976d2 !important;
+
+    box-shadow:
+        0 0 10px
+        rgba(
+            25,
+            118,
+            210,
+            0.2
+        ) !important;
+}
+
+/* Tables */
+
+.table {
+
+    margin-bottom: 0 !important;
+}
+
+.table th {
+
+    font-weight: 700;
+
+    text-align: center;
+}
+
+.table td {
+
+    vertical-align: middle;
+
+    text-align: center;
+}
+
+/* Custom Scrollbar */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #1976d2;
+
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #0f4c81;
 }

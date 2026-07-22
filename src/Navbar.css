@@ -1,0 +1,156 @@
+.navbar-custom {
+
+    backdrop-filter: blur(12px);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(15, 76, 129, 0.95),
+            rgba(21, 101, 192, 0.95)
+        ) !important;
+
+    border-bottom:
+        1px solid rgba(
+            255,
+            255,
+            255,
+            0.15
+        );
+}
+
+.navbar-toolbar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    min-height: 80px !important;
+}
+
+.navbar-brand {
+
+    display: flex;
+
+    align-items: center;
+
+    text-decoration: none !important;
+
+    color: white !important;
+
+    font-size: 1.8rem !important;
+
+    font-weight: 700 !important;
+
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.navbar-brand:hover {
+
+    color: #ffd54f !important;
+
+    transform: scale(1.03);
+}
+
+.nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.nav-btn {
+
+    color: white !important;
+
+    font-weight: 600 !important;
+
+    border-radius: 12px !important;
+
+    padding: 10px 18px !important;
+
+    transition: all 0.3s ease !important;
+}
+
+.nav-btn:hover {
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.12
+        ) !important;
+
+    transform: translateY(-2px);
+}
+
+.booking-btn {
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff9800,
+            #ffb300
+        ) !important;
+
+    color: white !important;
+
+    font-weight: 700 !important;
+
+    border-radius: 12px !important;
+
+    padding: 10px 20px !important;
+
+    box-shadow:
+        0 5px 15px
+        rgba(
+            255,
+            152,
+            0,
+            0.4
+        ) !important;
+
+    transition: all 0.3s ease !important;
+}
+
+.booking-btn:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 20px
+        rgba(
+            255,
+            152,
+            0,
+            0.5
+        ) !important;
+}
+
+@media (max-width: 768px) {
+
+    .navbar-toolbar {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 15px 0;
+    }
+
+    .nav-links {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .navbar-brand {
+
+        font-size: 1.5rem !important;
+    }
+}
